@@ -27,8 +27,9 @@ The dataset (`hour.csv`) contains **17,379 hourly records** and **17 features** 
 - **Year-over-Year Growth:** Average hourly rentals increased substantially from 2011 to 2012, reflecting growing adoption of the bike-sharing network.
 - **Multicollinearity:** `temp` and `atemp` showed a 0.99 correlation; `temp` was dropped during preprocessing to prevent redundancy.
 
----**
- Data Preprocessing & Feature Engineering**
+---
+**Data Preprocessing & Feature Engineering**
+
 
 1. **Date Extraction:** Extracted `day` from `dteday` and dropped `instant` and raw `dteday`.
 2. **Outlier Capping:** Applied the **IQR method** to cap extreme upper values in `windspeed` (> 0.4775).
